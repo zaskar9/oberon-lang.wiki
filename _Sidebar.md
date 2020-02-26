@@ -9,5 +9,6 @@
 - [[Microsoft toolchain]]
 
 **Language extensions**
+- [[Extended grammar]]
 - [[External procedures]]
 - [[Function procedures]]
