@@ -19,6 +19,6 @@ BEGIN
 END HelloWorld.
 ```
 
-On this wiki, you will find information about the dialect of Oberon supported by this project as well as tutorials on how to set up and compile the source code. General information about the Oberon programming language and its history can be found at the following locations.
+On this wiki, you will find information specific to this project such as the documentation of the dialect of Oberon supported by the compiler as well as tutorials on how to compile, install, and use the compiler. General information about the Oberon programming language and its history can be found at the following locations.
 - Niklaus Wirth's [Oberon](https://people.inf.ethz.ch/wirth/Oberon/index.html) page
 - [Project Oberon](https://www.ethoberon.ethz.ch) page
