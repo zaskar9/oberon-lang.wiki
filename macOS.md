@@ -8,12 +8,12 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 
 ### Installing Boost
 ```
-brew install boost
+> brew install boost
 ```
 
 ### Installing LLVM
 ```
-brew install llvm
+> brew install llvm
 ```
 
 ## Building the Frontend
