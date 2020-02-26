@@ -1,1 +1,6 @@
 [[Home]]
+**Installation**
+
+**Usage**
+
+**Documentation**
