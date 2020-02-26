@@ -21,7 +21,7 @@ The following example assumes that the Oberon LLVM frontend is used to compile t
 3. The final step is to link and generate the executable binary from the `Sort.obj` object file. In order to accomplish this, `link` can be used as shown below.
 
    ```
-   > link /nologo Sort.obj /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib msvcrt.lib legacy_stdio_definitions.lib
+   > link /nologo Sort.obj /machine:x64 /debug /INCREMENTAL /subsystem:console msvcrt.lib legacy_stdio_definitions.lib
    ```
 
-This creates the `Sort.exe` executable binary that can be invoked from the command line. Note that the libraries that need to be passed to the linker depend on which external procedures have been included in the Oberon module.
+This creates the `Sort.exe` executable binary that can be invoked from the command line. This example links against the Microsoft Visual C Runtime (`msvcrt.lib`). The library `legacy_stdio_definitions.lib` provides compatibility symbols for most of the functions and data exports that were removed from the Universal CRT as, for example, `printf`. Note that the libraries that need to be passed to the linker depend on which external procedures have been included in the Oberon source module.
