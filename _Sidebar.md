@@ -1,6 +1,6 @@
 [[Home]]
 
-**Installation**
+**Compiling and Installing**
 
 **Usage**
 
