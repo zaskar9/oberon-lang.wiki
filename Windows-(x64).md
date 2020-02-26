@@ -7,6 +7,7 @@ This page provides a tutorial on how to compile the LLVM frontend for the Oberon
 Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the LLVM Compiler Infrastructure (core libraries and tools) need to be installed. In order to accomplish this, please follow the steps outlined below.
 
 ### Installing Boost
+
 It is recommended to use Microsoft's [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager for Windows in order to install the required Boost components.
 
 1. Install vcpkg by following the steps below.
@@ -57,7 +58,7 @@ Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit m
    > msbuild /m -p:Configuration=Debug INSTALL.vcxproj
    ```
 
-   As a default, this will install the LLVM Compiler Infrastructure into the directory `C:\Program Files (x86)\LLVM`. If you would like to install LLVM to a different directory, consider specifying the `CMAKE_INSTALL_PREFIX` option in Step 2.
+   As a default, this command will install the LLVM Compiler Infrastructure into the directory `C:\Program Files (x86)\LLVM`. As a consequence, the command prompt from which the command is run needs elevated priviledges as, otherwise, it cannot write to that directory. If you would, therefore, like to install LLVM to a different directory, consider specifying the `CMAKE_INSTALL_PREFIX` option in Step 2.
 
 ## Building the Frontend
 
