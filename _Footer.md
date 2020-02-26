@@ -1,0 +1,1 @@
+(c) 2018-2020 University of Konstanz
