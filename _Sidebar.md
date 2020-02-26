@@ -8,3 +8,4 @@
 
 **Language extensions**
 - [[External procedures]]
+- [[Function procedures]]
