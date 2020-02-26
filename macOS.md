@@ -32,4 +32,4 @@ In order to build the LLVM frontend for the Oberon programming language on macOS
 
 4. Once the project is open, build it using the `Build` → `Build Project` menu. 
 
-Once the build successfully terminates, the `oberon0c` executable can be found in the `cmake-build-debug` or `cmake-build-release` subdirectory.
+Once the build successfully terminates, the `oberon0c` executable can be found in the `oberon-lang/cmake-build-debug` or `oberon-lang/cmake-build-release` subdirectory.
