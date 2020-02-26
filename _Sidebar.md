@@ -6,4 +6,5 @@
 
 **Using the compiler**
 
-**Language features**
+**Language extensions**
+- [[External procedures]]
