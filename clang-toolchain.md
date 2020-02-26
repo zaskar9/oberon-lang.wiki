@@ -1,2 +1,2 @@
-# Using the Oberon LLVM frontend with the clang toolchain
+# Using the compiler with the clang toolchain
 
