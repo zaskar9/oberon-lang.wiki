@@ -58,7 +58,7 @@ Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit m
    > msbuild /m -p:Configuration=Debug INSTALL.vcxproj
    ```
 
-   As a default, this command will install the LLVM Compiler Infrastructure into the directory `C:\Program Files (x86)\LLVM`. As a consequence, the command prompt from which the command is run needs elevated privilege as, otherwise, it cannot write to that directory. If you would, therefore, like to install LLVM to a different directory, consider specifying the `CMAKE_INSTALL_PREFIX` option in Step 2.
+   As a default, this command will install the LLVM Compiler Infrastructure into the `C:\Program Files (x86)\LLVM` directory. As a consequence, the command prompt from which the command is run needs elevated privilege as, otherwise, it cannot write to that directory. If you would, therefore, like to install LLVM to a different directory, consider specifying the `CMAKE_INSTALL_PREFIX` option in Step 2.
 
 ## Building the Frontend
 
