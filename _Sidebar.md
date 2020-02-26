@@ -1,6 +1,6 @@
 [[Home]]
 
-**Frontend compilation**
+**Building the frontend**
 - [[macOS]]
 - [[Windows (x64)]]
 
