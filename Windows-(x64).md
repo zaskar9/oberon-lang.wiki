@@ -61,4 +61,20 @@ Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit m
 
 ## Building the Frontend
 
-Clone the project repository from GitHub. Start CLion and select `Open` in the welcome dialog. Navigate to the folder to which you cloned the project repository and click `Open`. Once the project is open, build it using the `Build` → `Build Project` menu. Once the build successfully terminates, the `oberon0c` executable can be found in the `cmake-build-debug` or `cmake-build-release` subdirectory.
+In order to build the LLVM frontend for the Oberon programming language on Windows (x64), follow the steps below.
+
+1. Clone the project repository from GitHub.
+
+   ```
+   > git clone https://github.com/zaskar9/oberon-lang.git
+   ```
+
+2. Start Visual Studio and select `File` → `Open` → `Folder...` from the menu or press `Ctrl`+`Shift`+`Alt`+`O`.
+
+3. Navigate to the `oberon-lang` folder to which you cloned the project repository and click `Select Folder`. 
+
+4. Visual Studio will now run CMake to set up the project. Make sure that the build configuration in the tool bar of Visual Studio matches the build type specified earlier. For example, if LLVM was compiled in `Release` mode, Visual Studio's build configuration has to be `x64-Release`.
+
+5. Start the build using the `Build` → `Build All` menu or press `Ctrl`+`Shift`+`B`.
+
+Once the build successfully terminates, the `oberon0c.exe` executable can be found in the `oberon-lang\out\build\x64-Debug` or `oberon-lang\out\build\x64-Release` directory.
