@@ -1,6 +1,18 @@
-# Building the Compiler on macOS
+# Building the Oberon LLVM frontend on macOS
 
 This page provides a tutorial on how to compile the LLVM frontend for the Oberon programming language. Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the [CLion](https://www.jetbrains.com/clion/) IDE under macOS, which uses `CMakeLists.txt` natively as its project model. Furthermore, it is assumed that the Xcode toolchain (Apple clang) is used to build the compiler.
 
 ## Prerequisites
+
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the LLVM Compiler Infrastructure (core libraries and tools) need to be installed. It is recommended to use [Homebrew](https://brew.sh) in order to accomplish this.
+
+### Installing Boost
+```
+brew install boost
+```
+
+### Installing LLVM
+```
+brew install llvm
+```
 
