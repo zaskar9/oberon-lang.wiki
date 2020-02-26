@@ -8,9 +8,26 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 
 ### Installing Boost
 It is recommended to use Microsoft's [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager for Windows in order to install the required Boost components.
-```
-brew install boost
-```
+
+1. Install vcpkg by following the steps below.
+
+   ```
+   > git clone https://github.com/Microsoft/vcpkg.git
+   > cd vcpkg
+   > .\bootstrap-vcpkg.bat
+   ```
+
+2. Configure automatic, user-wide integration of libraries managed by vcpkg with Visual Studio 2019.
+
+   ```
+   > .\vcpkg integrate install
+   ```
+
+2. Use vcpkg to install the required Boost libraries (`system` and `filesystem`).
+
+   ```
+   > .\vcpkg install boost-system:x64-windows
+   > .\vcpkg install boost-filesystem:x64-
 
 ### Installing LLVM
 ```
