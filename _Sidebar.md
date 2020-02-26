@@ -1,7 +1,7 @@
 [[Home]]
 
-**Compiling and Installing**
+**Compiling the frontend**
 
-**Usage**
+**Using the compiler**
 
-**Documentation**
+**Language documentation**
