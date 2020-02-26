@@ -16,3 +16,6 @@ brew install boost
 brew install llvm
 ```
 
+## Building the Frontend
+
+Clone the project repository from GitHub. Start CLion and select `Open` in the welcome dialog. Navigate to the folder to which you cloned the project repository and click `Open`. Once the project is open, build it using the `Build` → `Build Project` menu. Once the build successfully terminates, the `oberon0c` executable can be found in the `cmake-build-debug` or `cmake-build-release` subdirectory.
