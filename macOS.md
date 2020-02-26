@@ -19,9 +19,17 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 ## Building the Frontend
 
 In order to build the LLVM frontend for the Oberon programming language on macOS, follow the steps below.
-1. Clone the project repository from GitHub. 
+
+1. Clone the project repository from GitHub.
+
+   ```
+   > git clone https://github.com/zaskar9/oberon-lang.git
+   ```
+
 2. Start CLion and select `Open` in the welcome dialog. 
-3. Navigate to the folder to which you cloned the project repository and click `Open`. 
+
+3. Navigate to the `oberon-lang` folder to which you cloned the project repository and click `Open`. 
+
 4. Once the project is open, build it using the `Build` → `Build Project` menu. 
 
 Once the build successfully terminates, the `oberon0c` executable can be found in the `cmake-build-debug` or `cmake-build-release` subdirectory.
