@@ -1,0 +1,1 @@
+Welcome to the project wiki of the LLVM frontend for the Oberon programming language. On this wiki, you will find information about the dialect of Oberon supported by this project as well as tutorials on how to set up and compile the source code.
