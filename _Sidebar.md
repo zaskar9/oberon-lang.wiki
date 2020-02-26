@@ -2,9 +2,11 @@
 
 **Frontend compilation**
 - [[macOS]]
-- [[win64]]
+- [[Windows (x64)]]
 
 **Using the compiler**
+- [[clang toolchain]]
+- [[Microsoft toolchain]]
 
 **Language extensions**
 - [[External procedures]]
