@@ -2,10 +2,10 @@
 
 The following example assumes that the Oberon LLVM frontend is used to compile the `Sort.Mod` module. Compilation from Oberon source code to a binary executable is accomplished in three steps. First the Oberon LLVM frontend translates the module into the LLVM IR (intermediate representation). Then the LLVM tools `opt` and `llc` are used to optimize LLVM IR and compile it into an object file, respectively. Finally, Microsoft's Incremental Linker is used to link and generate the executable. It is recommended to invoke all commands given below from the *x64 Native Tools Command Prompt for VS 2019* to ensure that the Microsoft build environment is properly initialized.
 
-1. Invoke the Oberon LLVM frontend `oberon0c` using the following command to translate module `Sort.Mod` to LLVM IR.
+1. Invoke the Oberon LLVM frontend `oberon-lang` using the following command to translate module `Sort.Mod` to LLVM IR.
 
    ```
-   > oberon0c Sort.Mod
+   > oberon-lang --filetype=ll Sort.Mod
    ```
 
    This will create a new file called `Sort.ll` containing the serialized LLVM IR in textual format.
