@@ -24,10 +24,11 @@ It is recommended to use Microsoft's [vcpkg](https://github.com/microsoft/vcpkg)
    > .\vcpkg integrate install
    ```
 
-2. Use vcpkg to install the required Boost libraries (`system`, `filesystem`, and `program_options`).
+2. Use vcpkg to install the required Boost libraries (`system`, `convert`, `filesystem`, and `program_options`).
 
    ```
    > .\vcpkg install boost-system:x64-windows
+   > .\vcpkg install boost-convert:x64-windows
    > .\vcpkg install boost-filesystem:x64-windows
    > .\vcpkg install boost-program-options:x64-windows
    ```
