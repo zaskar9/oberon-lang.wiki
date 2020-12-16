@@ -35,7 +35,7 @@ It is recommended to use Microsoft's [vcpkg](https://github.com/microsoft/vcpkg)
 
 ### Installing LLVM
 
-Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit more work. While it can also be installed using `vcpkg`, it usually takes a while before a new release of LLVM is integrated into the distribution.  It is therefore recommended to build LLVM from the official project sources. As a prerequisite, make sure that you have a recent version of [CMake for Windows](https://cmake.org/download/) and [Python](https://www.python.org/downloads/windows/) installed on your system. Then build LLVM by following the steps described below.
+Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit more work. While it can also be installed using `vcpkg`, it usually takes a while before a new release of LLVM is integrated into their distribution.  It is therefore recommended to build LLVM from the official project sources. As a prerequisite, make sure that you have a recent version of [CMake for Windows](https://cmake.org/download/) and [Python](https://www.python.org/downloads/windows/) installed on your system. Then build LLVM by following the steps described below.
 
 1. Clone the LLVM project repository from GitHub and create a separate build directory to avoid interfering with the source tree.
 
