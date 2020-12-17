@@ -1,14 +1,16 @@
 [[Home]]
 
-**Building the frontend**
+**Building the Frontend**
 - [[macOS]]
+- [[Linux]]
 - [[Windows (x64)]]
 
-**Using the compiler**
-- [[clang toolchain]]
-- [[Microsoft toolchain]]
+**Using the Compiler**
+- [[Apple Clang Toolchain]]
+- [[GCC Toolchain]]
+- [[Microsoft MSVC Toolchain]]
 
-**Language extensions**
-- [[Extended grammar]]
-- [[External procedures]]
-- [[Function procedures]]
+**Language Extensions**
+- [[Extended Grammar]]
+- [[External Procedures]]
+- [[Function Procedures]]
