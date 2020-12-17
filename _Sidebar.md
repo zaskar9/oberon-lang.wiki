@@ -3,7 +3,7 @@
 **Building the Frontend**
 - [[macOS]]
 - [[Linux]]
-- [[Windows (x64)]]
+- [Windows (x64)](Windows (x64))
 
 **Using the Compiler**
 - [[Apple Clang Toolchain]]
