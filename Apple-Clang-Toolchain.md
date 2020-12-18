@@ -1,4 +1,4 @@
-# Using the compiler with the clang toolchain
+# Using the compiler with the Apple clang toolchain
 
 The following example assumes that the Oberon LLVM frontend is used to compile the `Sort.Mod` module. Compilation from Oberon source code to a binary executable is accomplished in three steps. First the Oberon LLVM frontend translates the module into the LLVM IR (intermediate representation). Then the LLVM tools `opt` and `llc` are used to optimize and compile the LLVM IR, respectively. Finally, `clang` is used to link and generate the executable.
 
