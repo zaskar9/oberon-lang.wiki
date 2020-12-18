@@ -4,7 +4,7 @@ This page provides a tutorial on how to compile the LLVM frontend for the Oberon
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the LLVM Compiler Infrastructure (core libraries and tools) need to be installed. In order to accomplish this, please follow the steps outlined below.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. In order to accomplish this, please follow the steps outlined below.
 
 ### Installing Boost
 
@@ -35,7 +35,21 @@ It is recommended to use Microsoft's [vcpkg](https://github.com/microsoft/vcpkg)
 
 ### Installing LLVM
 
-Installing the LLVM Compiler Infrastructure under Windows (x64) requires a bit more work. While it can also be installed using `vcpkg`, it usually takes a while before a new release of LLVM is integrated into their distribution.  It is therefore recommended to build LLVM from the official project sources. As a prerequisite, make sure that you have a recent version of [CMake for Windows](https://cmake.org/download/) and [Python](https://www.python.org/downloads/windows/) installed on your system. Then build LLVM by following the steps described below.
+There are several possible ways to install the LLVM Compiler Infrastructure under Windows (x64) and integrate it with Visual Studio. In this documentation, we will discuss how LLVM can be installed using vcpkg and how it can be built from the sources.
+
+#### Installing LLVM using vcpkg
+
+Using the Microsoft C++ Library Manager is the simplest way to install LLVM on Windows (x64). There are, however, some drawbacks. First, vcpkg will compile and install both the release and the debug version of LLVM, which requires 70-80 GB of free harddisk space during installation. Second, it typically takes a while before a new release of LLVM is integrated into the vcpkg distribution. Should any of these two factors present a problem, please refer to the instructions given below on how to build LLVM from the sources.
+
+Assuming, you already followed the steps described above to install Boost using vcpkg, LLVM can be compiled and installed with the following command.
+
+   ```
+   > .\vcpkg install llvm:x64-windows
+   ```
+
+#### Build LLVM from the sources
+
+If the latest version of LLVM is not yet available as a vcpkg package or if you only want to compile the release or the debug version, you can build LLVM from the official project sources. As a prerequisite, make sure that you have a recent version of [CMake for Windows](https://cmake.org/download/) and [Python](https://www.python.org/downloads/windows/) installed on your system. Then build LLVM by following the steps described below.
 
 1. Clone the LLVM project repository from GitHub and create a separate build directory to avoid interfering with the source tree.
 
