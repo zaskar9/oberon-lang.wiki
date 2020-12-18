@@ -23,7 +23,7 @@ In order to build the LLVM frontend for the Oberon programming language on macOS
 1. Clone the project repository from GitHub.
 
    ```
-   > git clone https://github.com/zaskar9/oberon-lang.git
+   > git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
    ```
 
 2. Start CLion and select `Open` in the welcome dialog. 
