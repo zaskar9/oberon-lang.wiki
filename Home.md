@@ -31,7 +31,7 @@ This project follows the approach of implementing a language-specific frontend f
 
 - `Scanner` scans the input character by character and returns a stream of tokens
 - `Parser` checks whether the stream of tokens returned by the `Scanner` conforms to the grammar of the Oberon programming language and returns an abstract syntax tree
-- `Checker` checks wether the abstract syntax tree returned by the `Parser` conforms to the language semantics of the Oberon programming language
-- `CodeGen` translates the abstract syntax tree into the intermediate representation used by the LLVM Compiler Infrastructure
+- `Analyzer` checks whether the abstract syntax tree returned by the `Parser` conforms to the language semantics of the Oberon programming language
+- `Compiler` translates the abstract syntax tree into the intermediate representation used by the LLVM Compiler Infrastructure
 
 Since the LLVM frontend for Oberon relies on the LLVM Compiler Infrastructure, it simply generates a file containing the serialized LLVM IR. Using LLVM tools such as the LLVM optimizer `opt` and the LLVM compiler `llc`, this returned filed can be translated into an object file, which finally can be linked using the operating systems compiler toolchain to obtain an executable binary file.
