@@ -1,4 +1,4 @@
-# Using the compiler with the Microsoft toolchain
+# Using the compiler with the Microsoft MSVC toolchain
 
 The following example assumes that the Oberon LLVM frontend is used to compile the `Sort.Mod` module. Compilation from Oberon source code to a binary executable is accomplished in three steps. First the Oberon LLVM frontend translates the module into the LLVM IR (intermediate representation). Then the LLVM tools `opt` and `llc` are used to optimize LLVM IR and compile it into an object file, respectively. Finally, Microsoft's Incremental Linker is used to link and generate the executable. It is recommended to invoke all commands given below from the *x64 Native Tools Command Prompt for VS 2019* to ensure that the Microsoft build environment is properly initialized.
 
