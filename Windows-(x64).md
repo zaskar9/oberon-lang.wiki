@@ -47,7 +47,7 @@ Assuming, you already followed the steps described above to install Boost using 
    > .\vcpkg install llvm:x64-windows
    ```
 
-#### Build LLVM from the sources
+#### Building LLVM from the sources
 
 If the latest version of LLVM is not yet available as a vcpkg package or if you only want to compile the release or the debug version, you can build LLVM from the official project sources. As a prerequisite, make sure that you have a recent version of [CMake for Windows](https://cmake.org/download/) and [Python](https://www.python.org/downloads/windows/) installed on your system. Then build LLVM by following the steps described below.
 
