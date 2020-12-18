@@ -69,7 +69,7 @@ In order to build the LLVM frontend for the Oberon programming language on Windo
 1. Clone the project repository from GitHub.
 
    ```
-   > git clone https://github.com/zaskar9/oberon-lang.git
+   > git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
    ```
 
 2. Start Visual Studio and select `File` → `Open` → `Folder...` from the menu or press `Ctrl`+`Shift`+`Alt`+`O`.
@@ -80,4 +80,4 @@ In order to build the LLVM frontend for the Oberon programming language on Windo
 
 5. Start the build using the `Build` → `Build All` menu or press `Ctrl`+`Shift`+`B`.
 
-Once the build successfully terminates, the `oberon0c.exe` executable can be found in the `oberon-lang\out\build\x64-Debug` or `oberon-lang\out\build\x64-Release` directory.
+Once the build successfully terminates, the `oberon-lang.exe` executable can be found in the `oberon-lang\out\build\x64-Debug` or `oberon-lang\out\build\x64-Release` directory.
