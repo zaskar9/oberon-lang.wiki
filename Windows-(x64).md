@@ -80,7 +80,7 @@ If the latest version of LLVM is not yet available as a vcpkg package or if you 
 
 In order to build the LLVM frontend for the Oberon programming language on Windows (x64), follow the steps below.
 
-1. Clone the project repository from GitHub.
+1. Clone the project repository from GitLab.
 
    ```
    > git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
