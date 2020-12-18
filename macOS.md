@@ -20,7 +20,7 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 
 In order to build the LLVM frontend for the Oberon programming language on macOS, follow the steps below.
 
-1. Clone the project repository from GitHub.
+1. Clone the project repository from GitLab.
 
    ```
    > git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
