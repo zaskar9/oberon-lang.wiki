@@ -10,7 +10,6 @@
 - [GCC Toolchain](GCC-Toolchain)
 - [Microsoft MSVC Toolchain](Microsoft-MSVC-Toolchain)
 
-**Language Extensions**
-- [Extended Grammar](Extended-Grammar)
-- [External Procedures](External-Procedures)
-- [Function Procedures](Function-Procedures)
+**Oberon Compatibility**
+- [Language Semantics](lang-semantics)
+
