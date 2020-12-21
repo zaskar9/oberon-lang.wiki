@@ -11,5 +11,5 @@
 - [Microsoft MSVC Toolchain](Microsoft-MSVC-Toolchain)
 
 **Oberon Compatibility**
-- [Language Semantics](lang-semantics)
+- [Language Semantics](Language-Semantics)
 
