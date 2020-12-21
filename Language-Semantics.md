@@ -1,0 +1,1 @@
+The following summarizes the language rules of Oberon that the LLVM frontend for Oberon is currently checking during semantic analysis.
