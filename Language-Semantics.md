@@ -31,7 +31,7 @@ Both arguments must have the same type, the result is of type `BOOLEAN`.
 Arguments must be `BOOLEAN` values, the result is of type `BOOLEAN`.
 
 # Name Use
-Names must be declared before they can be used. Undeclared names must be reported.
+Names must be declared before they can be used. Undeclared names must be reported. Oberon follows lexical scoping, i.e., if a name is not declared in the local scope, its enclosing scopes are checked.
 
 ## Variables and Actual Parameters
 If a selector is present, it must be checked that the name refers to either an `ARRAY` or `RECORD`, respectively. If a selector references a `RECORD`-field, existence of this field must be checked. If a selector indexes an `ARRAY`-field and the index is given as a constant or constant expression, array bounds must be checked.
