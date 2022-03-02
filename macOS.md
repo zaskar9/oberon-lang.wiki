@@ -30,7 +30,6 @@ In order to build the LLVM frontend for the Oberon programming language on macOS
 
 3. Navigate to the `oberon-lang` folder to which you cloned the project repository and click `Open`. 
 
-4. Once the project is open, build it using the `Build` → `Build Project` menu. 
-**Note** On Apple Silicon (e.g., M1), it may be required to pass the command line argument `-DCMAKE_OSX_ARCHITECTURES=arm64` to CMake to ensure that an ARM64 binary is built.
+4. Once the project is open, build it using the `Build` → `Build Project` menu. **Note** On Apple Silicon (e.g., M1), it may be required to pass the command line argument `-DCMAKE_OSX_ARCHITECTURES=arm64` to CMake to ensure that an ARM64 binary is built.
 
 Once the build successfully terminates, the `oberon-lang` executable can be found in the `oberon-lang/cmake-build-debug` or `oberon-lang/cmake-build-release` subdirectory.
