@@ -8,7 +8,7 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 
 ### Installing Boost
 ```
-> sudo apt install boost
+> sudo apt install libboost-dev
 ```
 
 ### Installing LLVM
