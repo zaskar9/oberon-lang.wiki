@@ -44,7 +44,7 @@ Using the Microsoft C++ Library Manager is the simplest way to install LLVM on W
 Assuming, you already followed the steps described above to install Boost using vcpkg, LLVM can be compiled and installed with the following command.
 
    ```
-   > .\vcpkg install llvm:x64-windows
+   > .\vcpkg install llvm[default-options,target-x86,tools]:x64-windows
    ```
 
 #### Building LLVM from the sources
