@@ -31,6 +31,12 @@ It is recommended to use Microsoft's [vcpkg](https://vcpkg.io/en/) C++ Library M
 2. Use vcpkg to install the required Boost components (`filesystem`, and `program_options`). The dependencies of these components will be installed as well.
 
    ```
+   .\vcpkg install boost-algorithm:x64-windows
+   ```
+   ```
+   .\vcpkg install boost-convert:x64-windows
+   ```
+   ```
    .\vcpkg install boost-filesystem:x64-windows
    ```
    ```
