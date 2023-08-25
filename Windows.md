@@ -1,5 +1,7 @@
 # Building the Oberon LLVM frontend on Windows (x64)
 
+[TOC]
+
 This page provides a tutorial on how to compile the LLVM frontend for the Oberon programming language on Windows (x64). Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the latest version of [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/). Starting with Visual Studio 2019, Visual Studio provides full support for CMake projects. Furthermore, it is assumed that the Microsoft toolchain (CL) is used to build the compiler.
 
 ## Prerequisites
