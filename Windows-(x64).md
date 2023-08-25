@@ -28,7 +28,7 @@ It is recommended to use Microsoft's [vcpkg](https://vcpkg.io/en/) C++ Library M
    .\vcpkg integrate install
    ```
 
-2. Use vcpkg to install the required Boost components (`filesystem`, and `program_options`). The dependencies of these components will be installed as well.
+2. Use vcpkg to install the required Boost components (`algorithm`, `convert`, `filesystem`, and `program_options`). The dependencies of these components will be installed as well.
 
    ```
    .\vcpkg install boost-algorithm:x64-windows
