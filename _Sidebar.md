@@ -3,7 +3,7 @@
 **Building the Frontend**
 - [macOS](macOS)
 - [Linux](Linux)
-- [Windows (x64)](Windows-(x64))
+- [Windows](Windows)
 - [Windows (arm64)](Windows-(arm64))
 
 **Using the Compiler**
