@@ -4,16 +4,16 @@ This page provides a tutorial on how to compile the LLVM frontend for the Oberon
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. It is recommended to use [Homebrew](https://brew.sh) in order to accomplish this.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. It is recommended to use the [Advanced Package Tool (APT)](https://en.wikipedia.org/wiki/APT_(software)) in order to accomplish this.
 
 ### Installing Boost
 ```
-> sudo apt install libboost-all-dev
+sudo apt install libboost-all-dev
 ```
 
 ### Installing LLVM
 ```
-> sudo apt install llvm-dev
+sudo apt install llvm-dev
 ```
 
 ## Building the Frontend
@@ -23,7 +23,7 @@ In order to build the LLVM frontend for the Oberon programming language on Linux
 1. Clone the project repository from GitLab.
 
    ```
-   > git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
+   git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
    ```
 
 2. Start CLion and select `Open` in the welcome dialog. 
