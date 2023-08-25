@@ -1,3 +1,9 @@
 ```
+> .\vcpkg --allow-unsupported install llvm[default-options,target-aarch64,tools]:arm64-windows
+```
+
+
+```
 > cmake.exe ..\llvm -G "Visual Studio 17 2022" -A ARM64 -DCMAKE_BUILD_TYPE=Debug -DLLVM_TARGETS_TO_BUILD=AArch64 -DLLVM_BUILD_TOOLS=ON -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_BUILD_BENCHMARKS=OFF -DLLVM_BUILD_LLVM_DYLIB=OFF -DLLVM_LINK_LLVM_DYLIB=OFF -DLLVM_TEMPORARILY_ALLOW_OLD_TOOLCHAIN=ON
-````
+```
+
