@@ -1,4 +1,4 @@
-This page provides a tutorial on how to build the LLVM frontend for the Oberon programming language on Linux. Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the [CLion](https://www.jetbrains.com/clion/) IDE under Linux, which uses `CMakeLists.txt` natively as its project model. Furthermore, it is assumed that the GNU Compiler Collection (GCC) is used to build the compiler.
+This page provides a tutorial on how to build the LLVM frontend for the Oberon programming language on Linux. Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the [CLion](https://www.jetbrains.com/clion/) IDE under Linux, which uses `CMakeLists.txt` natively as its project model. Furthermore, the GNU Compiler Collection (GCC) is assumed to be used to compile the frontend.
 
 [[_TOC_]]
 
