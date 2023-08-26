@@ -4,7 +4,7 @@ This page provides a tutorial on how to build the LLVM frontend for the Oberon p
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using [Homebrew](https://brew.sh) is recommended to accomplish this. Note that this tutorial assumes that common build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using Homebrew.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using [Homebrew](https://brew.sh) is recommended to accomplish this. Note that this tutorial assumes that standard build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using Homebrew.
 
 ### Installing Boost
 ```
@@ -18,7 +18,7 @@ brew install llvm
 
 ## Building the Frontend
 
-To build the LLVM frontend for the Oberon programming language on macOS, either the Terminal or the CLion IDE can be used. 
+The LLVM frontend for the Oberon programming language on macOS can be built from the command line or using an IDE that supports CMake projects such as CLion.
 
 Begin by cloning the project repository from GitLab.
 
@@ -26,9 +26,9 @@ Begin by cloning the project repository from GitLab.
 git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
 ```
 
-### Terminal
+### Command Line
 
-1. Navigate to the `oberon-lang` directory and create a new directory `build`. Then, navigate to the newly created `build` directory.
+1. Navigate to the `oberon-lang` directory and create a new `build` directory. Then, navigate to the newly created `build` directory.
 
    ```
    cd oberon-lang
