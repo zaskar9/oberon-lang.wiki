@@ -4,7 +4,7 @@ This page provides a tutorial on how to build the LLVM frontend for the Oberon p
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using [Homebrew](https://brew.sh) is recommended to accomplish this. Note that this tutorial assumes that common build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using Homebrew.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using [Homebrew](https://brew.sh) is recommended to accomplish this. Note that this tutorial assumes that common build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using Homebrew.
 
 ### Installing Boost
 ```
