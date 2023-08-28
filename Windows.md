@@ -1,12 +1,12 @@
-# Building the Oberon LLVM frontend on Windows (x64)
+This page provides a tutorial on how to build the LLVM frontend for the Oberon programming language on Windows. Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the latest version of [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/). Starting with Visual Studio 2019, Visual Studio provides full support for CMake projects. Furthermore, the Microsoft toolchain (CL) is assumed to be used to compile the frontend.
 
-[TOC]
-
-This page provides a tutorial on how to compile the LLVM frontend for the Oberon programming language on Windows (x64). Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the latest version of [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/). Starting with Visual Studio 2019, Visual Studio provides full support for CMake projects. Furthermore, it is assumed that the Microsoft toolchain (CL) is used to build the compiler.
+[[_TOC_]]
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (system and filesystem component) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. In order to accomplish this, please follow the steps outlined below.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using Microsoft's [vcpkg](https://vcpkg.io/en/) C++ Library Manager for Windows is recommended to accomplish this.
+
+To accomplish this, please follow the steps outlined below.
 
 ### Installing Boost
 
