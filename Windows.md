@@ -49,7 +49,7 @@ Starting with Visual Studio 2022, a version of vcpkg is bundled with the Visual 
    .\vcpkg install llvm[default-options,target-x86,tools]:x64-windows
    ```
 
-Note that vpkg will build and install the `Debug` and `RelWithDebInfo` version of LLVM. Since both builds contain debug information, this required a significant amount of free hard-disk space (typically around 100-150 GB) during compilation.
+Note that vpkg will build and install the `Debug` and `RelWithDebInfo` version of LLVM. Since both builds contain debug information, this required a significant amount of free hard-disk space (typically around 100-150 GB) during compilation. Refer to the tutorial [Building LLVM from Sources](Building-LLVM-from-Sources) if that space is not available or if a later version of LLVM than the one provided by vcpkg is required.
 
 ### A Note on Windows on Arm
 
