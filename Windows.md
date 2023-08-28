@@ -4,7 +4,7 @@ This page provides a tutorial on how to build the LLVM frontend for the Oberon p
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using the Microsoft C++ Library Manager [vcpkg](https://vcpkg.io/en/) for Windows is recommended to accomplish this. Note that this tutorial assumes that standard build tools such as `git`, `nmake`, and `cmake` are available to build the frontend. Most of these tools are included in the path, if the commands given below are launched from the *Native Tools Command Prompt for VS*.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. Using the Microsoft C++ Library Manager [vcpkg](https://vcpkg.io/en/) for Windows is recommended to accomplish these tasks. Note that this tutorial assumes that standard build tools such as `git`, `nmake`, and `cmake` are available to build the frontend. Most of these tools are included in the path, if the commands given below are launched from the *Native Tools Command Prompt for VS*.
 
 ### Installing vcpkg
 
@@ -59,9 +59,39 @@ To build and install Boost on LLVM use the platform triple `arm64-windows` inste
 > .\vcpkg --allow-unsupported install llvm[default-options,target-aarch64,tools]:arm64-windows
 ```
 
-
-
 ## Building the Frontend
+
+The LLVM frontend for the Oberon programming language on Windows can be built from the command line or using an IDE that supports CMake projects such as Visual Studio 2019 (or later).
+
+### Command Line
+
+1. Navigate to the `oberon-lang` directory and create a new `build` directory. Then, navigate to the newly created `build` directory.
+
+   ```
+   cd oberon-lang
+   ```
+   ```
+   mkdir build
+   ```
+   ```
+   cd build
+   ```
+
+2. Invoke CMake to set up the build toolchain and generate the required build files.
+
+   ```
+   cmake .. -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE="%vcpkg_home%/scripts/buildsystems/vcpkg.cmake"
+   ```
+
+3. As a result, CMake will generate `Makefile`s that can be used to build the frontend.
+
+   ```
+   nmake
+   ```
+
+After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/src` subdirectory.
+
+### Visual Studio
 
 In order to build the LLVM frontend for the Oberon programming language on Windows (x64), follow the steps below.
 
@@ -75,8 +105,8 @@ In order to build the LLVM frontend for the Oberon programming language on Windo
 
 3. Navigate to the `oberon-lang` folder to which you cloned the project repository and click `Select Folder`. 
 
-4. Visual Studio will now run CMake to set up the project. Make sure that the build configuration in the tool bar of Visual Studio matches the build type specified earlier. For example, if LLVM was compiled in `Release` mode, Visual Studio's build configuration has to be `x64-Release`.
+4. Visual Studio will now run CMake to set up the project. Make sure that the build configuration in the tool bar of Visual Studio matches the build type specified earlier. For example, if LLVM was compiled in `Release` mode, Visual Studio's build configuration has to be `x64-Release` or `arm64-Release`, depending on the hardware platform.
 
 5. Start the build using the `Build` → `Build All` menu or press `Ctrl`+`Shift`+`B`.
 
-Once the build successfully terminates, the `oberon-lang.exe` executable can be found in the `oberon-lang\out\build\x64-Debug` or `oberon-lang\out\build\x64-Release` directory.
+Once the build successfully terminates, the `oberon-lang.exe` executable can be found in the `oberon-lang\out\build\x64-Debug\src` or `oberon-lang\out\build\x64-Release\src` directory. On Windows on Arm, the directories are `oberon-lang\out\build\arm64-Debug\src` or `oberon-lang\out\build\arm64-Release\src`, respectively.
