@@ -4,7 +4,6 @@
 - [macOS](macOS)
 - [Linux](Linux)
 - [Windows](Windows)
-- [Windows (arm64)](Windows-(arm64))
 
 **Using the Compiler**
 - [Apple Clang Toolchain](Apple-Clang-Toolchain)
