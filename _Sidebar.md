@@ -13,3 +13,6 @@
 **Oberon Compatibility**
 - [Language Semantics](Language-Semantics)
 
+**Miscellaneous**
+
+- [Building LLVM from Sources](Building-LLVM-from-Sources)
