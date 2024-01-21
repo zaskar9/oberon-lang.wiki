@@ -22,10 +22,10 @@ JIT mode has been tried and tested using the following configurations.
 
 ## Ubuntu 22.04.3
 - **aarch64**
-  - LLVM 17.0.6: symbols not found: `llvm_orc_registerEHFrameSectionWrapper`
+  - LLVM 17.0.6: no known issues
   - LLVM 18.0.0: `DoublyLinkedList.Mod` segfaults in JIT mode, but compiles and runs fine in normal mode
 - **x86_64**
-  - LLVM 17.0.6: symbols not found: `llvm_orc_registerEHFrameSectionWrapper`
+  - LLVM 17.0.6: no known issues
 ## Windows 10.0.22621.2506
 - **aarch64**
   - *status unknown*
