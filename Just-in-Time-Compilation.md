@@ -8,7 +8,7 @@ JIT mode is enabled by a new compiler option `-r` or `--run` that is followed by
 
 For example, the following command can be used to run `HelloWorld.Mod` in JIT mode.
 ```
-> ./oberon-lang -I ".;./include" -L ".;./lib" -loberon -r HelloWorld.Mod
+> ./oberon-lang -I ".:./include" -L ".:./lib" -loberon -r HelloWorld.Mod
 ```
 
 # Known Issues
@@ -23,11 +23,11 @@ JIT mode has been tried and tested using the following configurations.
 ## Ubuntu 22.04.3
 - **aarch64**
   - LLVM 17.0.6: no known issues
-  - LLVM 18.0.0: `DoublyLinkedList.Mod` segfaults in JIT mode, but compiles and runs fine in normal mode
+  - LLVM 18.0.0: no known issues
 - **x86_64**
   - LLVM 17.0.6: no known issues
 ## Windows 10.0.22621.2506
 - **aarch64**
   - *status unknown*
 - **x86_64**
-  - LLVM 17.0.2: no known issues (tested with static libraries)
+  - LLVM 17.0.2: `Symbols not found: [ __GSHandlerCheck, __security_cookie, __security_check_cookie ]` (MSCV toolchain)
