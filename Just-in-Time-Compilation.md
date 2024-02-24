@@ -30,4 +30,4 @@ JIT mode has been tried and tested using the following configurations.
 - **aarch64**
   - *status unknown*
 - **x86_64**
-  - LLVM 17.0.2: `Symbols not found: [ __GSHandlerCheck, __security_cookie, __security_check_cookie ]` (MSCV toolchain)
+  - LLVM 17.0.2: no known issues
