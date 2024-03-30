@@ -4,7 +4,7 @@
 - [macOS](macOS)
 - [Linux](Linux)
 - [Windows](Windows)
-- [MSYS2/Clang](MSYS2/Clang)
+- [MSYS2/Clang](MSYS2-Clang)
 
 **Using the Compiler**
 - [Apple Clang Toolchain](Apple-Clang-Toolchain)
