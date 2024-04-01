@@ -1,7 +1,7 @@
 This page provides a tutorial how to use the *Oberon* compiler with the *Clang* toolchain to target embedded devices. The selected target here is the *STM32F4-Discovery* board and the code is a simple
 busy loop led blinker.
 
-Reference to blog post for further relevant info: [link](https://vivonomicon.com/2018/04/22/bare-metal-stm32-programming-part-3-leds-and-buttons/)
+Reference this [blog post](https://vivonomicon.com/2018/04/22/bare-metal-stm32-programming-part-3-leds-and-buttons/) for further relevant information.
 
 ## Prerequisites
 
