@@ -37,33 +37,35 @@ scripts.
 
 The command are rather involved, so it is advicable to wrapp this in a Makefile:
 
-    ARMPATH=/c/LLVMEmbeddedToolchainForArm/bin
-    O7 := oberon-lang
-    CC := clang
-    CFLAGS=-Os -m32 -mthumb --target=thumbv7m-none-eabi -march=armv7m -mcpu=cortex-m4 -mfloat-abi=soft
-    CRT=-lcrt0
-    SEMIHOST=-lcrt0-semihost -lsemihost
-    QEMU=qemu-system-gnuarmeclipse
-    QEMUFLAGS=--verbose --board STM32F4-Discovery --mcu STM32F407ZG --semihosting-config enable=on,target=native -d unimp,guest_errors
+```Makefile
+ARMPATH=/c/LLVMEmbeddedToolchainForArm/bin
+O7 := oberon-lang
+CC := clang
+CFLAGS=-Os -m32 -mthumb --target=thumbv7m-none-eabi -march=armv7m -mcpu=cortex-m4 -mfloat-abi=soft
+CRT=-lcrt0
+SEMIHOST=-lcrt0-semihost -lsemihost
+QEMU=qemu-system-gnuarmeclipse
+QEMUFLAGS=--verbose --board STM32F4-Discovery --mcu STM32F407ZG --semihosting-config enable=on,target=native -d unimp,guest_errors
 
-    build: blinker.elf
+build: blinker.elf
 
-    blinker.ll: Blinker.ob07
-        @echo Compiling $<
-        @$(O7) -O0 --reloc=pic -fenable-extern -fenable-main -o $@ --filetype ll $<
+blinker.ll: Blinker.ob07
+    @echo Compiling $<
+    @$(O7) -O0 --reloc=pic -fenable-extern -fenable-main -o $@ --filetype ll $<
 
-    blinker.elf: blinker.ll
-        @echo Compiling $<
-        @$(ARMPATH)/$(CC) $(CFLAGS) $(SEMIHOST) -g -T ./stm32f407zg.ld -o $@ $<
+blinker.elf: blinker.ll
+    @echo Compiling $<
+    @$(ARMPATH)/$(CC) $(CFLAGS) $(SEMIHOST) -g -T ./stm32f407zg.ld -o $@ $<
 
-    run: blinker.elf
-        $(QEMU) $(QEMUFLAGS) --image $<
+run: blinker.elf
+    $(QEMU) $(QEMUFLAGS) --image $<
 
-    clean:
-        @echo Clean
-        @-rm -f *.elf *.ll
+clean:
+    @echo Clean
+    @-rm -f *.elf *.ll
 
-    .PHONY: clean run
+.PHONY: clean run
+```
 
 The semihost library variant is here linked and *printf* etc will work with the simulator
 and with real harware trough a debugger probe.
