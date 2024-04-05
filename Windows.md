@@ -46,7 +46,7 @@ Starting with Visual Studio 2022, a version of vcpkg is bundled with the Visual 
 ### Installing LLVM
 
    ```
-   .\vcpkg install llvm[default-options,target-x86,tools]:x64-windows
+   .\vcpkg install llvm[target-x86]:x64-windows
    ```
 
 Note that vpkg will build and install the `Debug` and `RelWithDebInfo` version of LLVM. Since both builds contain debug information, this required a significant amount of free hard-disk space (typically around 100-150 GB) during compilation. Refer to the tutorial [Building LLVM from Sources](Building-LLVM-from-Sources) if that space is not available or if a later version of LLVM than the one provided by vcpkg is required.
@@ -56,7 +56,7 @@ Note that vpkg will build and install the `Debug` and `RelWithDebInfo` version o
 To build and install Boost on LLVM use the platform triple `arm64-windows` instead of `x64-windows` in the commands above. Additionally, the command to build and install LLVM needs to include the option `--allow-unsupported` and `target-aarch64` instead of `target-x86` as shown below.
 
 ```
-> .\vcpkg --allow-unsupported install llvm[default-options,target-aarch64,tools]:arm64-windows
+> .\vcpkg --allow-unsupported install llvm[target-aarch64]:arm64-windows
 ```
 
 ## Building the Frontend
