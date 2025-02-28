@@ -44,10 +44,15 @@ Should any of these scenarios apply, follow the following steps to build and ins
 
    To enable the build using Visual Studio 2019 (Version 16.4) and before, the option `LLVM_TEMPORARILY_ALLOW_OLD_TOOLCHAIN=ON` is required. Building LLVM as a dynamic library under Windows is not supported using the MSVC toolchain. Please refer to the LLVM [documentation](https://llvm.org/docs/CMake.html) for detailed explanations of the build options given above.
 
-4. Once the build targets have been created by CMake, LLVM can be built and installed using the following command. Note that the given configuration option needs to match the build type specified in the previous command, i.e., `Debug` in the example given here.
+4. To build and install LLVM use the following commands.
 
    ```
-   msbuild /m -p:Configuration=Debug INSTALL.vcxproj
+   cmake --build . --config Debug --parallel
+   cmake --install . --config Debug
+   ```
+   ```
+   cmake --build . --config Release --parallel
+   cmake --install . --config Release
    ```
 
-   As a default, this command will install the LLVM Compiler Infrastructure into the `C:\Program Files (x86)\LLVM` directory. As a consequence, the command prompt from which the command is run needs elevated privilege as, otherwise, it cannot write to that directory. If you would, therefore, like to install LLVM to a different directory, consider specifying the `CMAKE_INSTALL_PREFIX` option in Step 2.
+   By default, these commands will install the LLVM Compiler Infrastructure into the `C:\Program Files (x86)\LLVM` directory. As a consequence, the command prompt from which the command is run needs elevated privilege as, otherwise, it cannot write to that directory. To install LLVM in a different directory, the `--prefix <dir>` option, e.g. `--prefix C:\LLVM`, can be used.
