@@ -38,7 +38,7 @@ Should any of these scenarios apply, follow the following steps to build and ins
    cmake ..\llvm -G "Visual Studio 17 2022" -A <arch> -DCMAKE_INSTALL_PREFIX="C:/LLVM" -DLLVM_TARGETS_TO_BUILD=<target> -DLLVM_BUILD_TOOLS=ON -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_BUILD_BENCHMARKS=OFF -DLLVM_BUILD_LLVM_DYLIB=OFF -DLLVM_LINK_LLVM_DYLIB=OFF
    ```
 
-   This command creates a multi-config build that can switch between Debug, Release, and other configuration. It will build the LLVM libraries and tools, but does not build the examples, tests, and benchmarks. 
+   This command creates a multi-config build that can switch between Debug, Release, and other configuration. It will build the LLVM libraries and tools, but does not build the examples, tests, and benchmarks. The binaries will be installed to `C:\LLVM`.
 
    Replace `<arch>` with the architecture the build runs on, i.e., `x64` or `ARM64`. Also replace `<target>` with the LLVM target that should be build, i.e., `X86` or `AArch64`. 
 
