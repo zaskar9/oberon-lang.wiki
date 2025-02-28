@@ -35,12 +35,12 @@ Should any of these scenarios apply, follow the following steps to build and ins
    cd build
    ```
    ```
-   cmake ..\llvm -G "Visual Studio 17 2022" -A <arch> -DCMAKE_INSTALL_PREFIX="C:/LLVM" -DLLVM_TARGETS_TO_BUILD=<target> -DLLVM_BUILD_TOOLS=ON -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_BUILD_BENCHMARKS=OFF -DLLVM_BUILD_LLVM_DYLIB=OFF -DLLVM_LINK_LLVM_DYLIB=OFF
+   cmake ..\llvm -G "Visual Studio 17 2022" -A <arch> -DCMAKE_DEBUG_POSTFIX=d -DLLVM_TARGETS_TO_BUILD=<target> -DLLVM_BUILD_TOOLS=ON -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_BUILD_BENCHMARKS=OFF -DLLVM_BUILD_LLVM_DYLIB=OFF -DLLVM_LINK_LLVM_DYLIB=OFF
    ```
 
-   This command creates a multi-config build that can switch between Debug, Release, and other configuration. It will build the LLVM libraries and tools, but does not build the examples, tests, and benchmarks. The binaries will be installed to `C:\LLVM`.
+   This command creates a multi-config build that can switch between Debug, Release, and other configuration. It will build the LLVM libraries and tools, but does not build the examples, tests, and benchmarks.
 
-   Replace `<arch>` with the architecture the build runs on, i.e., `x64` or `ARM64`. Also replace `<target>` with the LLVM target that should be build, i.e., `X86` or `AArch64`. 
+   Replace `<arch>` with the architecture the build runs on, i.e., `x64` or `arm64`. Also replace `<target>` with the LLVM target that should be build, i.e., `X86` or `AArch64`. 
 
    To enable the build using Visual Studio 2019 (Version 16.4) and before, the option `LLVM_TEMPORARILY_ALLOW_OLD_TOOLCHAIN=ON` is required. Building LLVM as a dynamic library under Windows is not supported using the MSVC toolchain. Please refer to the LLVM [documentation](https://llvm.org/docs/CMake.html) for detailed explanations of the build options given above.
 
