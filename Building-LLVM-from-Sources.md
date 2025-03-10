@@ -35,7 +35,7 @@ Should any of these scenarios apply, follow the following steps to build and ins
    cd build
    ```
    ```
-   cmake ..\llvm -G "Visual Studio 17 2022" -A <arch> -DCMAKE_DEBUG_POSTFIX=d -DLLVM_TARGETS_TO_BUILD=<target> -DLLVM_BUILD_TOOLS=ON -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_BUILD_BENCHMARKS=OFF -DLLVM_BUILD_LLVM_DYLIB=OFF -DLLVM_LINK_LLVM_DYLIB=OFF
+   cmake ..\llvm -G "Visual Studio 17 2022" -A <arch> -Thost=<arch> -DLLVM_ENABLE_PROJECTS=clang
    ```
 
    This command creates a multi-config build that can switch between Debug, Release, and other configurations. It will build the LLVM libraries and tools, but does not build the examples, tests, and benchmarks.
