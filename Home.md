@@ -5,19 +5,19 @@ Welcome to the project wiki of the LLVM frontend for the Oberon programming lang
 ```Pascal
 MODULE HelloWorld;
 
-CONST Message = "Hoi Niklaus!\n";
+CONST Message = "Hoi Niklaus!";
 
 (* Import `printf` function from C <stdio.h> library. *)
-PROCEDURE printf(format: STRING; ...): INTEGER; EXTERN;
+PROCEDURE [ "C" ] PrintF(format: ARRAY OF CHAR; ...): INTEGER; EXTERNAL [ "printf" ];
 
-(* Writes a string value to standard out. *)
-PROCEDURE Write(str: STRING);
+(* Writes a string to standard out and adds a newline character at the end. *)
+PROCEDURE WriteLn(str: ARRAY OF CHAR);
 BEGIN
-    printf(str)
-END Write;
+    printf("%s\n", str)
+END WriteLn;
 
 BEGIN
-    Write(Message)
+    WriteLn(Message)
 END HelloWorld.
 ```
 
