@@ -5,39 +5,35 @@ The resulting compiler can follow the same usage description for clang on the Ap
 
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [MSYS2](https://www.msys2.org/) installer need to be downloaded and installed.
-
-## Building the Frontend
-
-Open the `clang64.exe` shell in the MSYS2 installation folder.
-
-### Build
+Before the Oberon LLVM frontend can be built, the [MSYS2](https://www.msys2.org/) installer need to be downloaded and installed. Open the `clang64.exe` shell in the MSYS2 installation folder.
 
    ```
-   pacman -S make
+   pacman -S ninja
+   pacman -S mingw-w64-clang-x86_64-python
+   pacman -S mingw-w64-clang-x86_64-python-pip
    pacman -S mingw-w64-clang-x86_64-toolchain
    pacman -S mingw-w64-clang-x86_64-boost
    pacman -S mingw-w64-clang-x86_64-cmake
+   pip3 install lit [--break-system-packages]
+   pip3 install filecheck [--break-system-packages]
+   pip3 install sphinx [--break-system-packages]
+   pip3 install sphinx_rtd_theme [--break-system-packages]
+   ```
+
+## Building the Frontend
+
+   ```
    git clone https://github.com/zaskar9/oberon-lang.git
    cd oberon-lang/
    mkdir build
-   cd build
-   cmake .. -G "MSYS Makefiles"
-   make
-   cd ../liboberon
-   make install
+   cmake -B ./build -S . -G "Ninja" -DCMAKE_BUILD_TYPE=Release
+   cmake --build ./build --parallel
    ```
 
-The resulting executable is in the `oberon-lang/build/src` folder.
-The runtime is placed in `oberon-lang/test/oberon/{lib,include}`.
-
-### Run unittests
+## Running the unit tests
 
    ```
-   pacman -S mingw-w64-clang-x86_64-python
-   pacman -S mingw-w64-clang-x86_64-python-pip
-   pip3 install --user lit
-   pip3 install --user filecheck
+
    cd oberon-lang/build
    make test
    ```
