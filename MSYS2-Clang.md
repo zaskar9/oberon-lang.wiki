@@ -8,6 +8,7 @@ The resulting compiler can follow the same usage description for clang on the Ap
 Before the Oberon LLVM frontend can be built, the [MSYS2](https://www.msys2.org/) installer need to be downloaded and installed. Open the `clang64.exe` shell in the MSYS2 installation folder.
 
    ```
+   pacman -S git
    pacman -S ninja
    pacman -S mingw-w64-clang-x86_64-python
    pacman -S mingw-w64-clang-x86_64-python-pip
@@ -33,9 +34,7 @@ Before the Oberon LLVM frontend can be built, the [MSYS2](https://www.msys2.org/
 ## Running the unit tests
 
    ```
-
-   cd oberon-lang/build
-   make test
+   cmake --build ./build --target test
    ```
 
 Note that the `lit.exe` and `filecheck.exe` needs to be placed in the `PATH`.
