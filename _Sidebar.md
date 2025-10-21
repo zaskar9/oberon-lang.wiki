@@ -13,9 +13,6 @@
 - [Just-in-Time Compilation](Just-in-Time-Compilation)
 - [Embedded Devices](Embedded-Devices)
 
-**Oberon Compatibility**
-- [Language Semantics](Language-Semantics)
-
 **Miscellaneous**
 
 - [Building LLVM from Sources](Building-LLVM-from-Sources)
