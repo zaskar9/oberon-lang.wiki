@@ -8,6 +8,7 @@
 
 **Using the Compiler**
 - [Command Line Interface](Command-Line-Interface)
+- [Compiling and Linking](Compiling-and-Linking)
 - [Apple Clang Toolchain](Apple-Clang-Toolchain)
 - [GCC Toolchain](GCC-Toolchain)
 - [Microsoft MSVC Toolchain](Microsoft-MSVC-Toolchain)
