@@ -14,6 +14,18 @@ brew install boost
 brew install llvm
 ```
 
+### Installing Test Framework
+```
+pip3 install lit [--break-system-packages]
+pip3 install filecheck [--break-system-packages]
+```
+
+### Installing Documentation Tools
+```
+pip3 install sphinx [--break-system-packages]
+pip3 install sphinx_rtd_theme [--break-system-packages]
+```
+
 ## Building the Frontend
 
 The LLVM frontend for the Oberon programming language on macOS can be built from the command line or using an IDE that supports CMake projects such as CLion.
