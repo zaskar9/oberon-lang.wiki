@@ -23,7 +23,7 @@ The LLVM frontend for the Oberon programming language on macOS can be built from
 Begin by cloning the project repository from GitLab.
 
 ```
-git clone https://gitlab.inf.uni-konstanz.de/michael.grossniklaus/oberon-lang.git
+git clone https://github.com/zaskar9/oberon-lang.git
 ```
 
 ### Command Line
