@@ -3,8 +3,8 @@
 **Building the Frontend**
 - [macOS](macOS)
 - [Linux](Linux)
-- [Windows](Windows)
-- [MSYS2/Clang (Windows)](MSYS2-Clang)
+- [Windows (Visual C++)](Windows)
+- [Windows (MSYS2/Clang)](MSYS2-Clang)
 
 **Using the Compiler**
 - [Apple Clang Toolchain](Apple-Clang-Toolchain)
