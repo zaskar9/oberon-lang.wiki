@@ -43,13 +43,13 @@ git clone https://github.com/zaskar9/oberon-lang.git
 2. Invoke CMake to set up the build toolchain and generate the required build files.
 
    ```
-   cmake .. -G "Unix Makefiles"
+   cmake .. -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
    ```
 
-3. As a result, CMake will generate `Makefile`s that can be used to build the frontend.
+3. As a result, CMake will create a generator that can be used to build the frontend.
 
    ```
-   make
+   make --build . --parallel
    ```
 
 After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/src` subdirectory.
