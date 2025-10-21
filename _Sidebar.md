@@ -7,8 +7,8 @@
 - [Windows (MSYS2/Clang)](MSYS2-Clang)
 
 **Using the Compiler**
-- [Useful Compiler Options](Compiler-Options)
-- [Clang and GCC Toolchain](Clang-GCC-Toolchain)
+- [Command Line Interface](Command-Line-Interface)
+- [Clang and GCC Toolchains](Clang-and-GCC-Toolchains)
 - [Microsoft MSVC Toolchain](Microsoft-MSVC-Toolchain)
 - [Apple Clang Toolchain](Apple-Clang-Toolchain)
 - [GCC Toolchain](GCC-Toolchain)
