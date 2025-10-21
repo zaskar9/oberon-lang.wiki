@@ -1,8 +1,6 @@
-# Command Level Interface
-
 This page details some of the most commonly used command line options supported by the Oberon compiler.
 
-## Version Information
+# Version Information
 
 Invoking the Oberon compiler with the `--version` option will print a message similar to the one shown below.
 ```
