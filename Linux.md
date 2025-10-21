@@ -1,20 +1,30 @@
 This page provides a tutorial on how to build the LLVM frontend for the Oberon programming language on Linux. Since this project uses [CMake](https://cmake.org) to manage its build process, it is recommended to use the [CLion](https://www.jetbrains.com/clion/) IDE under Linux, which uses `CMakeLists.txt` natively as its project model. Furthermore, the GNU Compiler Collection (GCC) is assumed to be used to compile the frontend.
 
-[[_TOC_]]
-
 ## Prerequisites
 
-Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. It is recommended to use the [Advanced Package Tool (APT)](https://en.wikipedia.org/wiki/APT_(software)) to accomplish this. Note that this tutorial assumes that standard build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using APT.
+Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) libraries (algorithm, convert, filesystem, and program-options components) and the [LLVM](https://www.llvm.org) Compiler Infrastructure (core libraries and tools) need to be installed. On Ubuntu, it is recommended to use the [Advanced Package Tool (APT)](https://en.wikipedia.org/wiki/APT_(software)), whereas on Fedora, it is recommended to use [Dandified YUM (DNF)](https://en.wikipedia.org/wiki/DNF_(software)) to accomplish this task. Note that this tutorial assumes that standard build tools such as `git`, `make`, and `cmake` are available on the system used to build the frontend. Otherwise, these tools can also be installed using either APT or DNF.
 
 ### Installing Boost
-```
-sudo apt install libboost-all-dev
-```
+
+- Ubuntu
+  ```
+  sudo apt install libboost-all-dev
+  ```
+- Fedora
+  ```
+  sudo dnf install boost-devel
+  ```
 
 ### Installing LLVM
-```
-sudo apt install llvm-dev
-```
+
+- Ubuntu
+  ```
+  sudo apt install llvm-dev
+  ```
+- Fedora
+  ```
+  sudo dnf install llvm-devel
+  ```
 
 ## Building the Frontend
 
@@ -43,13 +53,13 @@ git clone https://github.com/zaskar9/oberon-lang.git
 2. Invoke CMake to set up the build toolchain and generate the required build files.
 
    ```
-   cmake .. -G "Unix Makefiles"
+   cmake .. -G "Unix Makefiles" -DCMAKE_BUILD_TYPE
    ```
 
-3. As a result, CMake will generate `Makefile`s that can be used to build the frontend.
+3. As a result, CMake will create a generator that can be used to build the frontend.
 
    ```
-   make
+   cmake --build . --parallel
    ```
 
 After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/src` subdirectory.
