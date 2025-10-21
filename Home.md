@@ -13,7 +13,7 @@ PROCEDURE [ "C" ] PrintF(format: ARRAY OF CHAR; ...): INTEGER; EXTERNAL [ "print
 (* Writes a string to standard out and adds a newline character at the end. *)
 PROCEDURE WriteLn(str: ARRAY OF CHAR);
 BEGIN
-    printf("%s\n", str)
+    PrintF("%s\n", str)
 END WriteLn;
 
 BEGIN
