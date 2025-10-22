@@ -84,4 +84,4 @@ After the build successfully terminates, the `oberon-lang` binary can be found i
 
 3. Once the project is open, build it using the `Build` → `Build Project` menu. 
 
-Once the build successfully terminates, the `oberon-lang` executable can be found in the `oberon-lang/cmake-build-debug/src` or `oberon-lang/cmake-build-release/src` subdirectory.
+Once the build successfully terminates, the `oberon-lang` executable can be found in the `oberon-lang/cmake-build-debug/olang` or `oberon-lang/cmake-build-release/olang` subdirectory.
