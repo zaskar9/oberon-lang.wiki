@@ -62,7 +62,7 @@ git clone https://github.com/zaskar9/oberon-lang.git
    make --build . --parallel
    ```
 
-After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/src` subdirectory.
+After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/olang` subdirectory, whereas the standard library is located in the `oberon-lang/build/stdlib` directory.
 
 ### CLion
 
@@ -72,7 +72,7 @@ After the build successfully terminates, the `oberon-lang` binary can be found i
 
 3. Once the project is open, build it using the `Build` → `Build Project` menu.
 
-After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/cmake-build-debug/src` or `oberon-lang/cmake-build-release/src` subdirectory.
+After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/cmake-build-debug/olang` or `oberon-lang/cmake-build-release/olang` subdirectory.
 
 ### A Note on Apple Silicon
 
