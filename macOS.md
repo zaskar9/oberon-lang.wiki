@@ -62,7 +62,7 @@ git clone https://github.com/zaskar9/oberon-lang.git
    make --build . --parallel
    ```
 
-After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/olang` subdirectory, whereas the standard library is located in the `oberon-lang/build/stdlib` directory.
+After the build successfully terminates, the `oberon-lang` binary can be found in the `oberon-lang/build/olang` subdirectory, whereas the standard library is located in the `oberon-lang/build/stdlib` subdirectory.
 
 ### CLion
 
