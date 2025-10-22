@@ -61,3 +61,7 @@ We point Clang to the binary of the Oberon Standard Library using the `-L` and `
 ### Microsoft Visual C (Windows)
 
 Use the following command to link the object file into an executable with Microsoft Visual C (i.e., `link.exe`).
+```
+link.exe HelloWorld.obj /incremental:no /machine:x64 /subsystem:console /nodefaultlib:libcmt lib\oberon.lib msvcrt.lib legacy_stdio_definitions.lib
+```
+To have `link.exe` in the path environment, execute the above command from the *x64 Native Tools Command Prompt*. In order to execute the resulting binary `HelloWorld.exe`, `oberon.dll` needs to be located in the same directory or in a directory listed in the path environment.
