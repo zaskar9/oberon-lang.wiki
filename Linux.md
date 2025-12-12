@@ -15,15 +15,17 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
   sudo dnf install boost-devel
   ```
 
-### Installing LLVM
+### Installing LLVM and LLD
 
 - Ubuntu
   ```
   sudo apt install llvm-dev
+  sudo apt install liblld-dev
   ```
 - Fedora
   ```
   sudo dnf install llvm-devel
+  sudo dnf install lld-devel
   ```
 
 ### Installing Test Framework
