@@ -9,9 +9,10 @@ Before the Oberon LLVM frontend can be built, the [Boost](https://boost.org) lib
 brew install boost
 ```
 
-### Installing LLVM
+### Installing LLVM and LLD
 ```
 brew install llvm
+brew install lld
 ```
 
 ### Installing Test Framework
